@@ -1,0 +1,7 @@
+# Juros EM: eventos (cap. 8)
+
+* [Alta de juros de emergência: pague no curto prazo e receba a ponta curta cerca de 1 mês depois](alta-emergencial-juros-rates.md) - Receber antes ou no dia de uma alta de emergência perde muito; mantenha um viés pagador e comece a receber a ponta curta cerca de 1 mês depois, antes do segundo degrau da taxa.
+* [Aprenda a amar o carry negativo: curva invertida é sinal para receber](inversao-curva-receber.md) - A inversão do 2s10s em países de juros baixos é sinal para receber o swap de 10 anos; nos de juros altos (Turquia, Índia) também funciona, mas exige cerca de 40 dias de paciência.
+* [Desastres naturais: receba no curto prazo e pague o rali](desastres-naturais.md) - Depois de um desastre de mais de 1% do PIB, o swap de 2 anos cai (receiver curto, ~20 dias) e depois volta; a curva abre (2s5s, ~10 bp em 40 dias).
+* [Inclusão em índice: compre a notícia e venda o fato](inclusao-em-indice.md) - Depois do anúncio de inclusão no WGBI ou no GBI-EM, os bonds sobem até a inclusão efetiva; realize alguns dias depois (ou quando mais de 50% já entrou, se a inclusão for escalonada). O FX quase não reage.
+* [Surpresas de CPI e de BC continuam: siga o movimento do swap de 2 anos](surpresas-cpi-e-bc.md) - Quando o swap local de 2 anos anda mais de 2 desvios-padrão num CPI ou numa reunião do BC, o movimento continua (~1 a 1,5 desvio-padrão em 20-25 dias). Escolha os países.

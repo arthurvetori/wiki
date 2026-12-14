@@ -1,0 +1,7 @@
+# Portfólio, big data e ML (cap. 10-11)
+
+* [Alocação sem Markowitz: 50-50 entre externa e local; risk parity em EMFX](alocacao-sem-markowitz.md) - Entre EMBI e GBI-EM, uma mistura 50-50 supera o risk parity. Numa carteira EMFX, risk parity (IR 1,31), HRP (1,23) e pesos iguais (1,14) superam o índice de moedas do GBI-EM (0,61).
+* [Benchmarks mais inteligentes: países pequenos superam os grandes](benchmarks-e-fronteira.md) - O EMBI com pesos iguais (IR 0,49 contra 0,38) e com peso inverso ao PIB superam o EMBI; dar peso pelo PIB rende menos. Mercados de fronteira (NEXGEM) são um EMBI com beta maior.
+* [Big data e machine learning em EM: foque no CPI e na China](big-data-e-ml.md) - Big data é uma corrida armamentista em que só quem chega primeiro ganha. Em renda fixa EM, use para prever o CPI oficial (web scraping) e a atividade real chinesa (satélites); use ML supervisionado com interpretação humana.
+* [Derivativos: armas de alfa em massa](derivativos-alfa.md) - Use swaps (IRS, ND-IRS), CDS e total return swaps para operar a ponta curta, a curva e os spreads de asset swap, separar a visão de juros da de câmbio e reduzir impostos e custos.
+* [ESG em EM: ajuste pelo estágio de desenvolvimento e olhe a mudança](esg-em.md) - Notas ESG agregadas punem os países pobres; use fundos de um fator só (priorizando externalidades como CO2), ajuste pelo PIB per capita e premie a melhora, não o nível.

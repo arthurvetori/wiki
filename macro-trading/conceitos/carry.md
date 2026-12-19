@@ -19,3 +19,7 @@ generated:
 - **Swaps:** a taxa fixa menos a flutuante esperada, mais o **roll-down** (o ganho ao "deslizar" pela curva).
 
 **Lições do livro:** em EMFX, o carry simples contra o USD está "quebrado" desde 2011. Em crédito, ainda funciona. Em juros, **carry negativo não é motivo para evitar um receiver** (curva invertida = cortes à frente).
+
+**Outras fontes:**
+- Koijen, Moskowitz, Pedersen e Vrugt (2018) tratam o carry como característica universal: o retorno com preços constantes, medido antes e sem modelo. Ele prevê retornos em ações, títulos globais, commodities, Treasuries, crédito e opções. As estratégias de carry perdem juntas em recessões globais e crises de liquidez ([fonte](../fontes/koijen-et-al-2018-carry.md)).
+- Em títulos, o carry é aproximadamente **inclinação mais roll-down**, e a falha da [hipótese das expectativas](hipotese-das-expectativas.md) é o motivo de ele pagar. Veja [Curva inclinada paga para ficar na ponta longa](../regras/curva/curva-inclinada-paga-ponta-longa.md) e [Carry, momentum e valor também funcionam na curva](../regras/curva/estilos-na-curva.md).

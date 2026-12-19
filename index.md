@@ -12,4 +12,4 @@ Comece por [AGENTS.md](AGENTS.md) (convenções) ou navegue abaixo.
 
 # Seções
 
-* [Macro trading (EM Fixed Income & FX)](macro-trading/) - 111 páginas
+* [Macro trading (EM Fixed Income & FX)](macro-trading/) - 151 páginas

@@ -44,6 +44,7 @@ SECTION_NAMES = {
     "em-rates-eventos": "Juros EM: eventos (cap. 8)",
     "em-credit": "Crédito EM (cap. 9)",
     "portfolio": "Portfólio, big data e ML (cap. 10-11)",
+    "curva": "Curva de juros: evidência acadêmica e de bancos centrais",
 }
 
 FM_RE = re.compile(r"\A---\n(.*?)\n---\n", re.S)

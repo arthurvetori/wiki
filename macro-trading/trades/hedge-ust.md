@@ -23,5 +23,6 @@ generated:
 ## Regras que usam este trade
 
 <!-- regras:auto -->
+* [Alta do prêmio de prazo dos EUA inclina as curvas EM](../regras/curva/term-premium-eua-inclina-curvas-em.md) - Choques de juros dos EUA chegam aos emergentes sobretudo pelo prêmio de prazo, o que pesa mais na ponta longa local. Alta de UST puxada por prêmio e dólar forte é o pior cenário para receivers longos em EM.
 * [Treasuries e a ponta longa EM: dois regimes](../regras/em-rates/ust-e-ponta-longa-em.md) - Numa venda violenta de UST, pague todas as pontas longas EM. Em regime calmo, mantenha os receivers locais e use UST pagos como hedge, mas só com EMFX estável.
 <!-- /regras:auto -->

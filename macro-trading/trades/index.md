@@ -2,6 +2,7 @@
 
 * [Alocação regional (overweight/underweight)](alocacao-regional.md) - Mudar o peso entre regiões (CEEMEA, Latam, Ásia) contra o benchmark conforme a visão sobre EUR e commodities.
 * [Asset swap (swap spread)](asset-swap.md) - Posição no spread entre o yield do bond e a taxa do swap de mesmo prazo; volta à média e tem pouca direção.
+* [Butterfly (aposta na curvatura da curva)](butterfly.md) - Opera o miolo da curva contra as duas pontas (ex.: 2s5s10s), neutro em nível e, se bem pesado, também em inclinação. Ganha quando a curvatura volta para o valor justo.
 * [Carry em crédito EM](carry-credito.md) - Comprar os créditos de maior spread e vender os de menor (8 contra 8, ajustado por vol) ou trocar soberanos por quasi-soberanos.
 * [Carry trade em FX](carry-trade.md) - Comprar moedas de juro alto financiadas em moedas de juro baixo; na forma simples (contra o USD) não rende desde 2011.
 * [Comprado em USD / sair de risco EM](long-usd.md) - Ficar comprado em USD contra EMFX ou reduzir o risco EM quando os sinais de estresse global acendem.

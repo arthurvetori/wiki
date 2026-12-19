@@ -24,6 +24,7 @@ generated:
 ## Regras que usam este trade
 
 <!-- regras:auto -->
+* [Carry, momentum e valor também funcionam na curva](../regras/curva/estilos-na-curva.md) - Os mesmos estilos usados em FX e ações (valor = juro real, momentum = tendência dos yields, carry = inclinação mais roll-down) explicam os prêmios de nível, inclinação e curvatura.
 * [Commodities e inflação EM: receba juros nos produtores](../regras/em-rates/commodities-inflacao-em.md) - A inflação é global (o 1º componente explica 55-83%); nos produtores de commodities, commodities mais caras derrubam a inflação via câmbio. Commodities passam para o PPI, depois o CPI, depois o núcleo, depois a decisão do BC.
 * [Valuation em juros: receba os maiores juros reais e pague os menores](../regras/em-rates/valuation-juro-real-term-premium.md) - Ranqueie os países pelo juro real absoluto (não relativo à própria história): receber os 3 maiores e pagar os 3 menores gera alfa; prêmio de prazo mais de 1 desvio-padrão acima da própria história é sinal para receber.
 <!-- /regras:auto -->

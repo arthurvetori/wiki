@@ -5,11 +5,18 @@ Este repositório é um **bundle [OKF v0.3](https://github.com/open-knowledge-fo
 ## Para responder perguntas
 1. Comece pelo [index.md](index.md) e desça pelos `index.md` de cada pasta. Cada linha traz título e descrição.
 2. Para achar uma regra específica, procure no texto (grep) por `tags`, `x-wiki-asset-class` ou `x-wiki-trade-types` no frontmatter.
-3. Cite a fonte: toda página tem `sources` e uma nota de rodapé `[^willer2020]` com a seção do livro.
-4. Os números são **backtests dos autores** (sem custos, amostras pequenas). Apresente-os assim, não como garantia.
+3. Cite a fonte: toda página tem `sources` e uma nota de rodapé (por exemplo, `[^willer2020]`) com a seção do livro ou do artigo.
+4. Os números são **backtests ou exemplos dos autores** (sem custos, amostras pequenas). Apresente-os assim, não como garantia.
 
 ## Estrutura
-A wiki é dividida em **seções** (pastas de primeiro nível). Hoje existe só `macro-trading/` (EM Fixed Income & FX). Seções novas seguem o mesmo layout por dentro:
+A wiki é dividida em **seções** (pastas de primeiro nível):
+- `macro-trading/`: EM Fixed Income & FX (livro de Willer, mais artigos sobre curva de juros e prêmio de prazo).
+- `opcoes/`: volatilidade, modelos e estratégias (Natenberg, Wystup e Clark).
+- `renda-fixa/`: apreçamento, risco e gestão de carteira (Martellini, Priaulet e Priaulet).
+
+`opcoes/` e `renda-fixa/` têm duas pastas extras: `modelos/` (`type: Concept`, um modelo de apreçamento por página, com trade-offs) e `codigo/` (implementações em Python com testes: `python opcoes/codigo/test_opcoes.py` e `python renda-fixa/codigo/test_renda_fixa.py`).
+
+Por dentro, cada seção segue este layout:
 
 | Pasta (dentro da seção) | `type` | Conteúdo |
 |---|---|---|
@@ -24,7 +31,7 @@ type: Trading Rule            # obrigatório (OKF)
 title: "..."                  # recomendado
 description: "..."            # recomendado, 1 frase
 tags: [...]
-x-wiki-asset-class: [emfx | em-rates | em-credit | em-local]
+x-wiki-asset-class: [emfx | em-rates | em-credit | em-local]   # macro-trading; opcoes/: [opcoes-geral | opcoes-fx]; renda-fixa/: [renda-fixa]
 x-wiki-trade-types: [receiver, payer, ...]   # = nomes de arquivo em <seção>/trades/
 x-wiki-book-section: "6.5"
 sources: [{id, resource, title}]
@@ -35,7 +42,7 @@ Chaves próprias usam o prefixo `x-wiki-` (convenção OKF de extensão).
 ## Regras de edição
 - **Links:** use **links Markdown relativos** (`[texto](../../trades/receiver.md)`). O OKF não reconhece `[[wikilinks]]`. O Obsidian lê os dois (deixe "Use [[Wikilinks]]" desligado e o formato de link como "Relative path to file").
 - `index.md` e `log.md` são reservados (sem frontmatter, exceto o `index.md` da raiz).
-- Depois de criar ou editar páginas, rode `python scripts/gerar_indices.py`. Ele refaz os índices e as listas cruzadas entre trades e regras e valida os links (`--check` só valida).
+- Depois de criar ou editar páginas, rode `python scripts/gerar_indices.py`. Ele refaz os índices e as listas cruzadas entre trades e regras e valida a wiki (`--check` só valida). A validação confere links relativos, slugs de trade, campos obrigatórios por tipo, os `resource` das fontes, notas de rodapé sem definição e títulos duplicados na mesma seção.
 - Registre as mudanças em `log.md` (o mais recente no topo, `## AAAA-MM-DD`).
 - **Direitos autorais:** escreva com suas palavras. Não cole trechos longos dos livros. Os PDFs ficam em `pdf/`, que está no `.gitignore` e **nunca** deve ser publicado.
 - Quando um humano revisar uma página, acrescente `verified: [{by: "human:<id>", at: "AAAA-MM-DD"}]`.

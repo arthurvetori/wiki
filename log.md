@@ -2,6 +2,26 @@
 
 ## 2026-12-19
 
+**Seção nova: renda-fixa/** Criada a partir de *Fixed-Income Securities* (Martellini, Priaulet e Priaulet, 2003). Conteúdo:
+- 11 conceitos: preços e taxas, estrutura a termo, curva zero, duration e convexidade, hedge por fatores, swaps, futuros e CTD, opções embutidas e OAS, spread de crédito, MBS e ABS, gestão passiva.
+- 5 modelos: comparativo de modelos de juros, árvore binomial calibrada, Vasicek e CIR, Black-76 para caps e swaptions, modelos de crédito.
+- 11 tipos de trade e 13 regras, em `gestao-ativa/`, `risco/`, `derivativos/` e `credito/`.
+- Implementações em `renda-fixa/codigo/renda_fixa.py`, com 17 testes passando.
+
+**Validação** O `scripts/gerar_indices.py` agora confere campos obrigatórios, os `resource` das fontes, notas de rodapé sem definição e títulos duplicados, além dos links. Também passou a gravar com fim de linha LF. Todas as seções passam na validação. Ainda não houve revisão humana.
+
+## 2026-12-19
+
+**Seção nova: opcoes/** Criada a partir de *Option Volatility and Pricing* (Natenberg, 2015), *FX Options and Structured Products* (Wystup, 2006) e *Foreign Exchange Option Pricing* (Clark, 2011), mais uma página com os artigos clássicos dos modelos. Conteúdo:
+- 10 conceitos: volatilidade, vol histórica, vol implícita, estrutura a termo, smile e skew, convenções de FX, gregas, hedge dinâmico, paridade put-call e exercício antecipado.
+- 9 modelos com trade-offs: comparativo, Black-Scholes/GK/Black-76, binomial, vanna-volga, vol local, Heston, SABR, LSV e métodos numéricos.
+- 12 tipos de trade e 16 regras, em `volatilidade/`, `estrategias/`, `skew/`, `risco-de-modelo/` e `fx/`.
+- Implementações em `opcoes/codigo/opcoes.py`, com 19 testes passando.
+
+O `AGENTS.md` foi atualizado. Ainda não houve revisão humana.
+
+## 2026-12-19
+
 **Fontes externas: quantificação do prêmio de prazo** Foram criadas 12 páginas de fonte: Kim-Wright, Kim-Orphanides, BIS (Cohen, Hördahl e Xia), Bauer-Rudebusch-Wu, Crump-Eusepi-Moench, Cieslak-Povala, Ludvigson-Ng, Bauer-Hamilton, Wright, Abrahams et al., BCB (curva DI) e Chernov-Creal-Hördahl. Também foram criados 3 conceitos (como medir o prêmio de prazo, previsibilidade do excesso de retorno e prêmio de risco de inflação) e 4 regras em `regras/curva/`. O `term-premium` passou a apontar para esses conceitos. As fontes foram lidas por resumos e páginas oficiais. Ainda não houve revisão humana.
 
 ## 2026-12-19

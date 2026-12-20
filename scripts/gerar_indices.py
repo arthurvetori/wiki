@@ -45,7 +45,28 @@ SECTION_NAMES = {
     "em-credit": "Crédito EM (cap. 9)",
     "portfolio": "Portfólio, big data e ML (cap. 10-11)",
     "curva": "Curva de juros: evidência acadêmica e de bancos centrais",
+    "opcoes": "Opções: volatilidade, modelos e estratégias",
+    "modelos": "Modelos de apreçamento",
+    "volatilidade": "Volatilidade: previsão e leitura",
+    "estrategias": "Estratégias e gestão de risco",
+    "skew": "Skew e smile",
+    "risco-de-modelo": "Risco de modelo e exóticos",
+    "fx": "Opções de câmbio (FX)",
+    "renda-fixa": "Renda fixa: apreçamento, risco e gestão de carteira",
+    "gestao-ativa": "Gestão ativa: timing e valor relativo",
+    "risco": "Risco de taxa e de modelo",
+    "derivativos": "Derivativos de juros",
+    "credito": "Crédito",
 }
+
+REQUIRED = {  # campos obrigatórios por tipo (além de `type`)
+    "Source": ["title", "description"],
+    "Concept": ["title", "description", "sources"],
+    "Trade Type": ["title", "description", "sources"],
+    "Trading Rule": ["title", "description", "sources", "x-wiki-trade-types"],
+}
+FOOTREF_RE = re.compile(r"\[\^([^\]]+)\](?!:)")
+FOOTDEF_RE = re.compile(r"^\[\^([^\]]+)\]:", re.M)
 
 FM_RE = re.compile(r"\A---\n(.*?)\n---\n", re.S)
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
@@ -109,7 +130,7 @@ def build_cross_links(cs: dict[Path, dict], errors: list[str]) -> None:
             for r in sorted(by_trade[slug], key=lambda r: rules[r]["title"])
         ] or ["* (nenhuma regra ainda)"]
         text = tp.read_text(encoding="utf-8")
-        tp.write_text(replace_block(text, "regras", "\n".join(lines)), encoding="utf-8")
+        tp.write_text(replace_block(text, "regras", "\n".join(lines)), encoding="utf-8", newline="\n")
     for rp, fm in rules.items():
         keys = [(section_of(rp), s) for s in (fm.get("x-wiki-trade-types") or [])]
         keys = [k for k in keys if k in trades]
@@ -120,7 +141,7 @@ def build_cross_links(cs: dict[Path, dict], errors: list[str]) -> None:
             m = re.search(r"^\[\^[^\]]+\]:", text, re.M)
             block = "## Tipos de trade\n\n<!-- trades:auto -->\n<!-- /trades:auto -->\n\n"
             text = text[: m.start()] + block + text[m.start():] if m else text.rstrip() + "\n\n" + block
-        rp.write_text(replace_block(text, "trades", f"Tipos de trade: {links}"), encoding="utf-8")
+        rp.write_text(replace_block(text, "trades", f"Tipos de trade: {links}"), encoding="utf-8", newline="\n")
 
 
 def build_indexes(cs: dict[Path, dict]) -> None:
@@ -151,7 +172,7 @@ def build_indexes(cs: dict[Path, dict]) -> None:
             fm = FM_RE.match(idx.read_text(encoding="utf-8"))
             if fm:
                 content = fm.group(0) + "\n" + content
-        idx.write_text(content, encoding="utf-8")
+        idx.write_text(content, encoding="utf-8", newline="\n")
 
 
 ROOT_HEADER = """# Wiki de Trading
@@ -177,9 +198,31 @@ def validate(cs: dict[Path, dict], errors: list[str]) -> None:
             dest = (ROOT / t.lstrip("/")) if t.startswith("/") else (p.parent / t)
             if not dest.exists():
                 errors.append(f"{p.relative_to(ROOT)}: link quebrado -> {target}")
+    titles: dict[tuple[str, str], Path] = {}
     for p, fm in cs.items():
-        if not str(fm.get("type", "")).strip():
-            errors.append(f"{p.relative_to(ROOT)}: frontmatter sem 'type'")
+        rel = p.relative_to(ROOT)
+        typ = str(fm.get("type", "")).strip()
+        if not typ:
+            errors.append(f"{rel}: frontmatter sem 'type'")
+            continue
+        for key in REQUIRED.get(typ, []):
+            if not fm.get(key):
+                errors.append(f"{rel}: campo obrigatório ausente '{key}'")
+        # `resource` das fontes: caminhos relativos precisam existir
+        for src in fm.get("sources") or []:
+            res = str(src.get("resource", "")) if isinstance(src, dict) else ""
+            if res and not re.match(r"^[a-z]+:", res) and not (p.parent / res).exists():
+                errors.append(f"{rel}: sources.resource inexistente -> {res}")
+        # notas de rodapé usadas precisam estar definidas
+        body = re.sub(r"```.*?```", "", p.read_text(encoding="utf-8"), flags=re.S)
+        undefined = set(FOOTREF_RE.findall(body)) - set(FOOTDEF_RE.findall(body))
+        for ref in sorted(undefined):
+            errors.append(f"{rel}: nota de rodapé sem definição [^{ref}]")
+        # títulos duplicados dentro da mesma seção
+        key = (section_of(p), str(fm.get("title", "")).strip().lower())
+        if key[1] and key in titles:
+            errors.append(f"{rel}: título duplicado com {titles[key].relative_to(ROOT)}")
+        titles.setdefault(key, p)
 
 
 def main() -> int:

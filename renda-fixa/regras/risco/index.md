@@ -1,0 +1,6 @@
+# Risco de taxa e de modelo
+
+* [Duration só serve para choques pequenos e paralelos](duration-so-para-choques-pequenos-e-paralelos.md) - O hedge por duration supõe deslocamentos pequenos e paralelos da curva. Para choques grandes, acrescente a convexidade; para mudanças de forma, hedgeie por fatores (PCA ou Nelson-Siegel).
+* [Em títulos com opção, use OAS e duration efetiva (e fixe a premissa de vol)](use-oas-e-duration-efetiva-em-callables.md) - Yield e duration modificada não servem para callables, putables e MBS. Compare pelo OAS e meça o risco pela duration e convexidade efetivas, sempre com a mesma premissa de volatilidade.
+* [MBS: modele o caminho dos juros e o pré-pagamento](mbs-modele-o-caminho.md) - O valor de um MBS depende de como os juros chegaram até hoje (burnout) e de quanto as pessoas vão refinanciar. Use Monte Carlo com um modelo de pré-pagamento e trate a convexidade negativa como risco central.
+* [Para análise e risco, prefira curvas ajustadas (Nelson-Siegel, splines) ao bootstrapping](prefira-metodos-indiretos-de-curva.md) - O bootstrapping é exato mas propaga ruído de preço e gera forwards serrilhadas. Ajustes indiretos com poucos parâmetros são mais estáveis e têm fatores interpretáveis; escolha bem a cesta de títulos.

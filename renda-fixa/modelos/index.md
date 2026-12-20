@@ -1,0 +1,7 @@
+# Modelos de apreçamento
+
+* [Black-76 para opções sobre futuros, caps, floors e swaptions](black-76-caps-swaptions.md) - O padrão de mercado para opções de juros vanilla: cada forward (ou taxa swap forward) é tratada como lognormal. Não é um modelo de curva, mas é a língua de cotação e a referência de calibração.
+* [Comparativo de modelos de juros: equilíbrio contra arbitragem, um contra vários fatores](comparativo-de-modelos-de-juros.md) - Modelos de taxa curta de equilíbrio (Vasicek, CIR) contra modelos de arbitragem calibrados à curva (Ho-Lee, Hull-White, BDT, HJM), e de um contra vários fatores: o que cada um acerta e o que custa.
+* [Modelos de crédito: estruturais (Merton) e de forma reduzida (intensidade)](modelos-de-credito.md) - Estruturais tratam a ação como uma call sobre os ativos e o default como ativos abaixo da dívida; de forma reduzida, o default é um evento com intensidade calibrada aos spreads. Interpretação contra tratabilidade.
+* [Vasicek e CIR (modelos de equilíbrio da taxa curta)](vasicek-e-cir.md) - Dois modelos de um fator com reversão à média e fórmula fechada para zero-cupons. O Vasicek é gaussiano (permite taxas negativas); o CIR tem vol proporcional a √r (taxas positivas).
+* [Árvore binomial de juros calibrada à curva (Ho-Lee, BDT, Hull-White)](arvore-binomial-de-juros.md) - Uma árvore de taxa curta cujos parâmetros por passo são escolhidos para reproduzir a curva zero de hoje. É a ferramenta padrão para callables, putables e OAS.

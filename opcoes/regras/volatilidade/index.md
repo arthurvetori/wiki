@@ -1,0 +1,7 @@
+# Volatilidade: previsão e leitura
+
+* [No vencimento, só a vol realizada importa](realizada-decide-no-vencimento.md) - Quanto mais tempo a posição fica aberta com hedge de delta, mais o resultado depende da vol realizada e menos da implícita. Até o vencimento, a implícita só muda a marcação no meio do caminho.
+* [Opções são caras em média, mas o seguro às vezes paga](opcoes-caras-em-media.md) - Na maior parte do tempo, a vol implícita fica acima da realizada que vem depois: vender vol paga em média. Mas os poucos episódios em que a implícita fica muito abaixo geram perdas grandes.
+* [Pondere o vega pela estrutura a termo antes de somar](pondere-vega-pela-estrutura.md) - Vegas de vencimentos diferentes não se somam: a vol curta mexe mais que a longa. Converta todos para 'pontos do mês de referência' usando a sensibilidade de cada mês.
+* [Preveja a vol combinando a vol recente com a média de longo prazo](previsao-mistura-recente-e-media.md) - A vol reverte à média e tem correlação serial. Para opções curtas, pese mais a vol recente; para longas, a média de longo prazo. Use a janela histórica mais próxima do prazo da opção.
+* [Use a vol implícita dos calendars para achar meses caros e baratos](vol-implicita-do-calendario.md) - Calcule a vol forward (ou a vol única que zera cada calendar spread) entre vencimentos vizinhos. Meses fora da curva suavizada indicam calendars e time butterflies com vantagem.

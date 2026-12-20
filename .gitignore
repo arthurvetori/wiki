@@ -6,3 +6,7 @@ pdf/
 .obsidian/workspace*.json
 .obsidian/cache
 .trash/
+
+# Python
+__pycache__/
+*.pyc

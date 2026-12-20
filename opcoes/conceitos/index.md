@@ -1,0 +1,12 @@
+# Conceitos
+
+* [Convenções de opções de câmbio (deltas, ATM, cotação)](convencoes-fx.md) - Em FX, as opções são cotadas em vol e por delta. Há quatro deltas (spot ou forward, pips ou premium-adjusted) e duas definições de ATM. Errar a convenção desloca o strike e a vol.
+* [Estrutura a termo da volatilidade e vol forward](estrutura-a-termo-vol.md) - Vols implícitas de prazos diferentes andam em ritmos diferentes: o curto oscila mais, o longo fica perto da média. A vol forward isola o trecho entre dois vencimentos e revela meses caros ou baratos.
+* [Exercício antecipado de opções americanas](exercicio-antecipado.md) - Exercer antes do vencimento só compensa quando o ganho de juros ou dividendos supera o valor de proteção (o valor-tempo) que se abandona. Calls sem dividendos nunca devem ser exercidas antes.
+* [Gregas: delta, gamma, theta, vega, rho, vanna e volga](gregas.md) - As sensibilidades do preço da opção. Delta e gamma medem o risco de preço, theta o tempo, vega a vol implícita; vanna e volga medem como o vega muda e explicam o custo do smile.
+* [Hedge dinâmico: como o gamma vira dinheiro](hedge-dinamico.md) - Quem compra uma opção e faz hedge de delta ganha quando a vol realizada supera a implícita paga, e perde no caso contrário. O P&L diário é ½·Γ·S²·(σ²_realizada − σ²_implícita)·dt.
+* [Paridade put-call e sintéticos](paridade-put-call.md) - Call menos put com o mesmo strike e vencimento é igual a um forward. Daí saem os sintéticos (call = put + ativo), as conversões e reversões, e as iron butterflies e iron condors.
+* [Smile e skew de volatilidade](smile-e-skew.md) - Cada strike tem a sua vol implícita porque os retornos reais têm caudas gordas e vol que depende do preço. Formatos típicos, como modelar e como o skew se move (sticky strike, sticky delta).
+* [Volatilidade histórica: estimadores e previsão](volatilidade-historica.md) - Como medir a vol realizada (close-to-close, Parkinson, Garman-Klass) e como prevê-la (médias ponderadas pelo prazo, EWMA, GARCH), com os trade-offs de cada método.
+* [Volatilidade implícita](volatilidade-implicita.md) - A vol que, posta no modelo, reproduz o preço de mercado. É um preço (como o mercado cota opções), não uma previsão perfeita: em média fica acima da realizada.
+* [Volatilidade: o que é e as suas quatro leituras](volatilidade.md) - Volatilidade é o desvio-padrão anualizado dos retornos logarítmicos. O trader lida com quatro versões dela: futura, histórica (realizada), implícita e prevista.

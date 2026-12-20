@@ -25,7 +25,7 @@ generated:
 ## Regras que usam este trade
 
 <!-- regras:auto -->
-* [Hedge com futuro de título: dimensione pelo CTD e acompanhe a troca de CTD](../regras/derivativos/hedge-com-futuro-acompanhe-o-ctd.md) - O futuro se comporta como o título mais barato de entregar, ajustado pelo fator de conversão. Calcule a quantidade de contratos pela $duration do CTD / CF e reveja quando o CTD muda.
+* [Hedge com futuro de título: dimensione pelo CTD e acompanhe a troca de CTD](../regras/derivativos-de-juros/hedge-com-futuro-acompanhe-o-ctd.md) - O futuro se comporta como o título mais barato de entregar, ajustado pelo fator de conversão. Calcule a quantidade de contratos pela $duration do CTD / CF e reveja quando o CTD muda.
 <!-- /regras:auto -->
 
 [^martellini2003]: Martellini, Priaulet & Priaulet (2003).

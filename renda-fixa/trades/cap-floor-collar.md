@@ -26,7 +26,7 @@ generated:
 ## Regras que usam este trade
 
 <!-- regras:auto -->
-* [Use Black-76 para cotar vanillas e um modelo de curva calibrado para exóticos](../regras/derivativos/black-76-para-cotar-modelo-de-curva-para-exoticos.md) - Black-76 é o padrão de cotação de caps, floors e swaptions, mas trata cada forward isoladamente. Para Bermudas, callables e produtos que dependem da forma da curva, use um modelo de arbitragem calibrado às vanillas.
+* [Use Black-76 para cotar vanillas e um modelo de curva calibrado para exóticos](../regras/derivativos-de-juros/black-76-para-cotar-modelo-de-curva-para-exoticos.md) - Black-76 é o padrão de cotação de caps, floors e swaptions, mas trata cada forward isoladamente. Para Bermudas, callables e produtos que dependem da forma da curva, use um modelo de arbitragem calibrado às vanillas.
 <!-- /regras:auto -->
 
 [^martellini2003]: Martellini, Priaulet & Priaulet (2003).

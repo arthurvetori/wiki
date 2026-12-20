@@ -31,7 +31,7 @@ Forwards são de balcão e não têm fluxos intermediários. Futuros são padron
 `Forward ≈ (Spot + accrued) × (1 + repo·t) − cupons recebidos`. Se o futuro está caro, faça **cash-and-carry** (compre o título e venda o futuro). Se está barato, faça o **reverse cash-and-carry**.
 
 ## Usos (cap. 11.6)
-Especulação alavancada; travar hoje a taxa de um empréstimo ou investimento futuro; arbitragem; **hedge** de carteiras, com quantidade ≈ $duration da carteira / ($duration do CTD / CF). Veja [Hedge com futuro de título: acompanhe o CTD](../regras/derivativos/hedge-com-futuro-acompanhe-o-ctd.md).
+Especulação alavancada; travar hoje a taxa de um empréstimo ou investimento futuro; arbitragem; **hedge** de carteiras, com quantidade ≈ $duration da carteira / ($duration do CTD / CF). Veja [Hedge com futuro de título: acompanhe o CTD](../regras/derivativos-de-juros/hedge-com-futuro-acompanhe-o-ctd.md).
 
 ## Implementação
 ```python

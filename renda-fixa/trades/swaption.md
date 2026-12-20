@@ -26,7 +26,7 @@ generated:
 
 <!-- regras:auto -->
 * [Em títulos com opção, use OAS e duration efetiva (e fixe a premissa de vol)](../regras/risco/use-oas-e-duration-efetiva-em-callables.md) - Yield e duration modificada não servem para callables, putables e MBS. Compare pelo OAS e meça o risco pela duration e convexidade efetivas, sempre com a mesma premissa de volatilidade.
-* [Use Black-76 para cotar vanillas e um modelo de curva calibrado para exóticos](../regras/derivativos/black-76-para-cotar-modelo-de-curva-para-exoticos.md) - Black-76 é o padrão de cotação de caps, floors e swaptions, mas trata cada forward isoladamente. Para Bermudas, callables e produtos que dependem da forma da curva, use um modelo de arbitragem calibrado às vanillas.
+* [Use Black-76 para cotar vanillas e um modelo de curva calibrado para exóticos](../regras/derivativos-de-juros/black-76-para-cotar-modelo-de-curva-para-exoticos.md) - Black-76 é o padrão de cotação de caps, floors e swaptions, mas trata cada forward isoladamente. Para Bermudas, callables e produtos que dependem da forma da curva, use um modelo de arbitragem calibrado às vanillas.
 <!-- /regras:auto -->
 
 [^martellini2003]: Martellini, Priaulet & Priaulet (2003).

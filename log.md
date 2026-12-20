@@ -16,7 +16,7 @@
 **Seção nova: renda-fixa/** Criada a partir de *Fixed-Income Securities* (Martellini, Priaulet e Priaulet, 2003). Conteúdo:
 - 11 conceitos: preços e taxas, estrutura a termo, curva zero, duration e convexidade, hedge por fatores, swaps, futuros e CTD, opções embutidas e OAS, spread de crédito, MBS e ABS, gestão passiva.
 - 5 modelos: comparativo de modelos de juros, árvore binomial calibrada, Vasicek e CIR, Black-76 para caps e swaptions, modelos de crédito.
-- 11 tipos de trade e 13 regras, em `gestao-ativa/`, `risco/`, `derivativos/` e `credito/`.
+- 11 tipos de trade e 13 regras, em `gestao-ativa/`, `risco/`, `derivativos-de-juros/` e `credito/`.
 - Implementações em `renda-fixa/codigo/renda_fixa.py`, com 17 testes passando.
 
 **Validação** O `scripts/gerar_indices.py` agora confere campos obrigatórios, os `resource` das fontes, notas de rodapé sem definição e títulos duplicados, além dos links. Também passou a gravar com fim de linha LF. Todas as seções passam na validação. Ainda não houve revisão humana.

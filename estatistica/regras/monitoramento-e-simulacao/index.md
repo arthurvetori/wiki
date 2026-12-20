@@ -1,0 +1,7 @@
+# Monitoramento e simulação
+
+* [Dimensione o número de simulações pelo erro que você aceita](dimensione-o-numero-de-simulacoes.md) - O erro de Monte Carlo cai com 1/√n: precisão 10 vezes maior custa 100 vezes mais simulações. Reporte sempre o erro-padrão da simulação e escolha n para que ele fique abaixo do que importa para a decisão.
+* [Monitore estratégias com CUSUM ou EWMA, não com o pior dia](monitore-com-cusum-ou-ewma.md) - Quebras de estratégia raramente aparecem como um dia extremo; aparecem como uma sequência de resultados um pouco piores. CUSUM e EWMA acumulam esses desvios pequenos e alarmam muito antes de um limite de perda diária.
+* [No bootstrap de retornos, reamostre blocos](bootstrap-preserve-a-dependencia.md) - O bootstrap comum embaralha os dias e destrói o agrupamento de volatilidade e a autocorrelação, subestimando drawdowns e o erro de estatísticas. Reamostre blocos de dias consecutivos.
+* [Teste as sequências de ganhos e perdas](teste-sequencias-de-ganhos-e-perdas.md) - Se as perdas vêm agrupadas além do acaso, os trades não são independentes: o risco de drawdown é maior que o calculado e pode haver mudança de regime. O teste de sequências mede isso sem supor distribuição.
+* [Teste o sinal por permutação](teste-o-sinal-por-permutacao.md) - Embaralhe o sinal no tempo (ou entre ativos) muitas vezes e refaça o backtest. Se o resultado real não se destaca da distribuição embaralhada, o sinal não tem informação, por melhor que pareça.

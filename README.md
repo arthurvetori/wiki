@@ -16,11 +16,12 @@ Comece pelo [index.md](index.md).
 | [Renda fixa](renda-fixa/) | Martellini, Priaulet & Priaulet (2003), *Fixed-Income Securities* | 1 | 13 | 10 | 11 | 5 |
 | [Derivativos](derivativos/) | Hull (2022), *Options, Futures, and Other Derivatives*, 11ª ed., com **XVA** (CVA, DVA, FVA, MVA, KVA) e documentos do BCBS e da ISDA | 2 | 14 | 8 | 12 + 7 XVA | 3 |
 | [Trading quantitativo](trading-quantitativo/) | Artigos acadêmicos: momentum e tendência (Jegadeesh-Titman, Moskowitz-Ooi-Pedersen), valor, carry, baixo risco, qualidade, pares (Gatev et al.), stat arb (Avellaneda-Lee), market making (Avellaneda-Stoikov), overfitting (Harvey-Liu-Zhu, Bailey-López de Prado) e custos | 3 | 18 | 15 | 10 | – |
+| [Estatística](estatistica/) | Ross (2009), *Introduction to Probability and Statistics for Engineers and Scientists*, 4ª ed., com aplicações a trading e referências de séries financeiras (Newey-West, bootstrap em blocos, regressão espúria) | 2 | 16 | 8 aplicações | 18 | – |
 
 Cada regra traz: a regra, por que funciona, evidência, exemplos do livro e ressalvas, sempre com nota de rodapé citando a seção da fonte.
 
 ## Código
-As seções de opções, renda fixa, derivativos e trading quantitativo têm implementações em Python, com testes. Nas três primeiras, os testes reproduzem exemplos numéricos dos livros; em trading quantitativo, usam dados simulados com resposta conhecida:
+As seções de opções, renda fixa, derivativos, trading quantitativo e estatística têm implementações em Python, com testes. Em opções, renda fixa, derivativos e estatística, os testes reproduzem exemplos numéricos dos livros; em trading quantitativo, usam dados simulados com resposta conhecida:
 
 | Arquivo | O que tem |
 |---|---|
@@ -28,6 +29,7 @@ As seções de opções, renda fixa, derivativos e trading quantitativo têm imp
 | [`renda-fixa/codigo/renda_fixa.py`](renda-fixa/codigo/renda_fixa.py) | Preço, yield, duration e convexidade, bootstrap, Nelson-Siegel/Svensson, PCA, CTD, Vasicek, CIR, árvore Ho-Lee, OAS, caps e swaptions, Merton, MBS |
 | [`derivativos/codigo/derivativos.py`](derivativos/codigo/derivativos.py) | Forwards, hedge de mínima variância, VaR/ES, CDS, perfis de exposição (EE, PFE), CVA, FVA, MVA, SA-CCR, KVA |
 | [`trading-quantitativo/codigo/quant.py`](trading-quantitativo/codigo/quant.py) | Sharpe, drawdown, Sharpe probabilístico e deflacionado, sinais de momentum e tendência, vol targeting, Kelly, meia-vida OU, pares, Avellaneda-Stoikov, Almgren-Chriss, impacto raiz quadrada |
+| [`estatistica/codigo/estatistica.py`](estatistica/codigo/estatistica.py) | Chebyshev, Bayes, binomial, TCL, intervalos z e t, Newey-West, testes z, poder e tamanho de amostra, regressão com inferência, MQP, qui-quadrado, sinal, postos, sequências (runs), EWMA, CUSUM, bootstrap (IID e estacionário), permutação |
 
 ```bash
 pip install numpy scipy pyyaml
@@ -35,6 +37,7 @@ python opcoes/codigo/test_opcoes.py
 python renda-fixa/codigo/test_renda_fixa.py
 python derivativos/codigo/test_derivativos.py
 python trading-quantitativo/codigo/test_quant.py
+python estatistica/codigo/test_estatistica.py
 ```
 
 ## Manutenção

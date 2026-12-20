@@ -1,0 +1,7 @@
+# Inferência: estimação e testes
+
+* [Calcule o poder antes de testar: um Sharpe de 0,5 precisa de ~25 anos](calcule-o-poder-antes-de-testar.md) - Para distinguir de zero um Sharpe anual de 0,5 com 5% de significância e 80% de poder são precisos cerca de 25 anos de dados. Saiba antes quanto dado é preciso para que o teste diga alguma coisa.
+* [Com caudas grossas, confirme com testes não paramétricos ou bootstrap](use-testes-robustos-com-caudas-grossas.md) - Um ou dois dias extremos podem dominar a média e o desvio. Confirme o resultado do teste t com o teste do sinal, o de postos ou o bootstrap, que não dependem da normalidade.
+* [Corrija o erro-padrão para autocorrelação e volatilidade variável](corrija-o-erro-padrao-para-dependencia.md) - As fórmulas de livro supõem observações independentes. Retornos de estratégias, sobretudo com posições que se sobrepõem, têm autocorrelação e volatilidade em grupos. Use Newey-West ou bootstrap em blocos.
+* [O p-valor não é a probabilidade de a estratégia ser falsa](p-valor-nao-e-probabilidade-da-hipotese.md) - O p-valor é a chance de um resultado tão bom se a estratégia não tivesse valor. A probabilidade de a estratégia ter valor depende também de quão raras são as boas ideias e de quantas foram testadas.
+* [O retorno médio se estima mal; a volatilidade, bem](retorno-medio-se-estima-mal.md) - O erro-padrão da média é σ/√T em anos: com 20% de volatilidade, mesmo 25 anos deixam ±4% ao ano de incerteza. A volatilidade se estima com precisão usando dados de alta frequência. Planeje com isso.

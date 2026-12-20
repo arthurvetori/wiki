@@ -13,6 +13,7 @@ Comece por [AGENTS.md](AGENTS.md) (convenções) ou navegue abaixo.
 # Seções
 
 * [Derivativos (Hull): mercados, apreçamento, risco e XVA](derivativos/) - 46 páginas
+* [Estatística e probabilidade aplicadas a trading (Ross)](estatistica/) - 44 páginas
 * [Macro trading (EM Fixed Income & FX)](macro-trading/) - 151 páginas
 * [Opções: volatilidade, modelos e estratégias](opcoes/) - 51 páginas
 * [Renda fixa: apreçamento, risco e gestão de carteira](renda-fixa/) - 41 páginas

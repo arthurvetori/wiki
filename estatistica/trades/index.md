@@ -1,0 +1,10 @@
+# Tipos de trade
+
+* [Aplicação: classificar sinais com regressão logística](classificacao-de-sinais.md) - Prever um resultado binário (o trade vai dar certo? haverá default? o mercado sobe?) com regressão logística, e avaliar a previsão com tabelas de acerto e probabilidades calibradas.
+* [Aplicação: comparar estratégias, gestores ou regimes](comparacao-de-estrategias.md) - Decidir se uma estratégia é melhor que outra, ou se o desempenho difere entre regimes: teste pareado nas diferenças, ANOVA para vários grupos, testes de postos quando as caudas são grossas.
+* [Aplicação: estimar VaR e risco de cauda](estimacao-de-risco.md) - Escolher a distribuição para medir risco: normal (paramétrico), empírica (histórico), t de Student ou simulação. A escolha muda muito o número nas caudas.
+* [Aplicação: hedge e beta por regressão](hedge-por-regressao.md) - Estimar a razão de hedge ou o beta regredindo os retornos do ativo nos do instrumento de hedge. O coeficiente é a razão de mínima variância; o R² diz quanto do risco o hedge elimina.
+* [Aplicação: monitorar uma estratégia em produção](monitoramento-de-estrategia.md) - Usar cartas de controle (EWMA, CUSUM) sobre o P&L, o slippage e o risco para detectar cedo que algo mudou, com uma taxa de falsos alarmes conhecida.
+* [Aplicação: simulação de Monte Carlo](simulacao-de-monte-carlo.md) - Simular trajetórias de preços, carteiras ou estratégias para obter distribuições de P&L, preços de derivativos e probabilidades de ruína, com o número de simulações escolhido pela precisão desejada.
+* [Aplicação: testar se há padrão (ou se é ruído)](teste-de-aleatoriedade.md) - Antes de operar um padrão, testar se os dados são compatíveis com aleatoriedade: sequências (runs), autocorrelação, razão de variâncias e tabelas de contingência.
+* [Aplicação: testar se uma estratégia ganha dinheiro](teste-de-estrategia.md) - Tratar o backtest como um teste de hipótese: H0 é retorno médio zero. Escolher o teste, corrigir o erro-padrão para dependência, olhar o poder e descontar as tentativas.

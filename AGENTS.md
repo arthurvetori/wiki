@@ -14,9 +14,10 @@ A wiki é dividida em **seções** (pastas de primeiro nível):
 - `opcoes/`: volatilidade, modelos e estratégias (Natenberg, Wystup e Clark).
 - `renda-fixa/`: apreçamento, risco e gestão de carteira (Martellini, Priaulet e Priaulet).
 - `derivativos/`: mercados, apreçamento, risco e **XVA** (Hull, 11ª ed.). Tem a pasta extra `xva/` (`type: Concept`) com CVA, DVA, FVA, MVA, KVA e exposição.
+- `estatistica/`: probabilidade e estatística aplicadas a trading (Ross, 4ª ed.). Aqui os "tipos de trade" (`trades/`) são **aplicações** (testar uma estratégia, hedge por regressão, monitoramento, Monte Carlo...).
 - `trading-quantitativo/`: estratégias sistemáticas (momentum, tendência, valor, carry, baixo risco, pares, stat arb, market making...), backtest, overfitting e execução, a partir de artigos acadêmicos.
 
-`opcoes/`, `renda-fixa/` e `derivativos/` têm duas pastas extras: `modelos/` (`type: Concept`, um modelo de apreçamento por página, com trade-offs) e `codigo/` (implementações em Python com testes: `python <seção>/codigo/test_*.py`). `trading-quantitativo/` tem só `codigo/`.
+`opcoes/`, `renda-fixa/` e `derivativos/` têm duas pastas extras: `modelos/` (`type: Concept`, um modelo de apreçamento por página, com trade-offs) e `codigo/` (implementações em Python com testes: `python <seção>/codigo/test_*.py`). `trading-quantitativo/` e `estatistica/` têm só `codigo/`.
 
 Por dentro, cada seção segue este layout:
 
@@ -33,7 +34,7 @@ type: Trading Rule            # obrigatório (OKF)
 title: "..."                  # recomendado
 description: "..."            # recomendado, 1 frase
 tags: [...]
-x-wiki-asset-class: [emfx | em-rates | em-credit | em-local]   # macro-trading; opcoes/: [opcoes-geral | opcoes-fx]; renda-fixa/: [renda-fixa]; derivativos/: [derivativos-geral | credito | xva]; trading-quantitativo/: [quant-acoes | quant-multiativos | quant-microestrutura]
+x-wiki-asset-class: [emfx | em-rates | em-credit | em-local]   # macro-trading; opcoes/: [opcoes-geral | opcoes-fx]; renda-fixa/: [renda-fixa]; derivativos/: [derivativos-geral | credito | xva]; trading-quantitativo/: [quant-acoes | quant-multiativos | quant-microestrutura]; estatistica/: [estatistica]
 x-wiki-trade-types: [receiver, payer, ...]   # = nomes de arquivo em <seção>/trades/
 x-wiki-book-section: "6.5"
 sources: [{id, resource, title}]

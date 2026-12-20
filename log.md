@@ -2,6 +2,15 @@
 
 ## 2026-12-20
 
+**Seção nova: estatistica/** Criada a partir de *Introduction to Probability and Statistics for Engineers and Scientists*, 4ª ed. (Ross, 2009), com aplicações a trading. Conteúdo:
+- 18 conceitos, um por capítulo do livro (descritiva, Bayes, esperança e variância, distribuições, TCL, estimação, intervalos, testes, regressão, ANOVA, aderência, não paramétricos, controle de qualidade, taxa de falha, simulação e bootstrap), mais os fatos estilizados dos retornos.
+- 8 aplicações (pasta `trades/`): testar e comparar estratégias, hedge por regressão, estimar risco, monitorar em produção, testar aleatoriedade, Monte Carlo, classificar sinais.
+- 16 regras, em `inferencia/`, `modelagem/` e `monitoramento-e-simulacao/`.
+- Fonte extra com artigos de estatística financeira (Mandelbrot, Cont, Granger-Newbold, Newey-West, Lo-MacKinlay, Efron, Politis-Romano, Page, White).
+- Implementações em `estatistica/codigo/estatistica.py`, com 22 testes; 14 deles reproduzem 18 exemplos do livro.
+
+## 2026-12-20
+
 **Seção nova: trading-quantitativo/** Pesquisa de estratégias quantitativas comuns em artigos acadêmicos (versões publicadas conferidas). Conteúdo:
 - 3 fontes: fatores e anomalias; arbitragem estatística, market making e volatilidade; metodologia de backtest, custos e dimensionamento.
 - 15 tipos de trade: momentum cross-section, trend following, valor, carry multiativos, baixo risco (BAB), qualidade, multifator, pares, stat arb por resíduos, reversão de curto prazo, PEAD, venda de volatilidade, market making, risk parity e vol targeting.

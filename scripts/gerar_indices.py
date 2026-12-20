@@ -67,6 +67,10 @@ SECTION_NAMES = {
     "fatores": "Prêmios de fator (momentum, valor, carry, baixo risco)",
     "arbitragem-estatistica": "Arbitragem estatística e reversão à média",
     "execucao-e-risco": "Execução, custos e dimensionamento",
+    "estatistica": "Estatística e probabilidade aplicadas a trading (Ross)",
+    "inferencia": "Inferência: estimação e testes",
+    "modelagem": "Modelagem: distribuições, regressão e carteiras",
+    "monitoramento-e-simulacao": "Monitoramento e simulação",
 }
 
 REQUIRED = {  # campos obrigatórios por tipo (além de `type`)

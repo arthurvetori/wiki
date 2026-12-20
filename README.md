@@ -15,23 +15,26 @@ Comece pelo [index.md](index.md).
 | [Opções](opcoes/) | Natenberg (2015), Wystup (2006), Clark (2011) e artigos clássicos (Black-Scholes, Heston, SABR, Dupire) | 4 | 16 | 12 | 10 | 9 |
 | [Renda fixa](renda-fixa/) | Martellini, Priaulet & Priaulet (2003), *Fixed-Income Securities* | 1 | 13 | 10 | 11 | 5 |
 | [Derivativos](derivativos/) | Hull (2022), *Options, Futures, and Other Derivatives*, 11ª ed., com **XVA** (CVA, DVA, FVA, MVA, KVA) e documentos do BCBS e da ISDA | 2 | 14 | 8 | 12 + 7 XVA | 3 |
+| [Trading quantitativo](trading-quantitativo/) | Artigos acadêmicos: momentum e tendência (Jegadeesh-Titman, Moskowitz-Ooi-Pedersen), valor, carry, baixo risco, qualidade, pares (Gatev et al.), stat arb (Avellaneda-Lee), market making (Avellaneda-Stoikov), overfitting (Harvey-Liu-Zhu, Bailey-López de Prado) e custos | 3 | 18 | 15 | 10 | – |
 
 Cada regra traz: a regra, por que funciona, evidência, exemplos do livro e ressalvas, sempre com nota de rodapé citando a seção da fonte.
 
 ## Código
-As seções de opções, renda fixa e derivativos têm implementações em Python, com testes que reproduzem exemplos numéricos dos livros:
+As seções de opções, renda fixa, derivativos e trading quantitativo têm implementações em Python, com testes. Nas três primeiras, os testes reproduzem exemplos numéricos dos livros; em trading quantitativo, usam dados simulados com resposta conhecida:
 
 | Arquivo | O que tem |
 |---|---|
 | [`opcoes/codigo/opcoes.py`](opcoes/codigo/opcoes.py) | Black-Scholes/Black-76, gregas, vol implícita, binomial, estimadores de vol, GARCH, convenções de delta de FX, vanna-volga, SABR, Heston, Dupire, Monte Carlo |
 | [`renda-fixa/codigo/renda_fixa.py`](renda-fixa/codigo/renda_fixa.py) | Preço, yield, duration e convexidade, bootstrap, Nelson-Siegel/Svensson, PCA, CTD, Vasicek, CIR, árvore Ho-Lee, OAS, caps e swaptions, Merton, MBS |
 | [`derivativos/codigo/derivativos.py`](derivativos/codigo/derivativos.py) | Forwards, hedge de mínima variância, VaR/ES, CDS, perfis de exposição (EE, PFE), CVA, FVA, MVA, SA-CCR, KVA |
+| [`trading-quantitativo/codigo/quant.py`](trading-quantitativo/codigo/quant.py) | Sharpe, drawdown, Sharpe probabilístico e deflacionado, sinais de momentum e tendência, vol targeting, Kelly, meia-vida OU, pares, Avellaneda-Stoikov, Almgren-Chriss, impacto raiz quadrada |
 
 ```bash
 pip install numpy scipy pyyaml
 python opcoes/codigo/test_opcoes.py
 python renda-fixa/codigo/test_renda_fixa.py
 python derivativos/codigo/test_derivativos.py
+python trading-quantitativo/codigo/test_quant.py
 ```
 
 ## Manutenção

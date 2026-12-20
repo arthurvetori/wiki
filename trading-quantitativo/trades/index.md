@@ -1,0 +1,17 @@
+# Tipos de trade
+
+* [Arbitragem estatística por resíduos (PCA ou ETFs)](stat-arb-residual.md) - Generalização de pares: tirar de cada ação a parte explicada por fatores (componentes principais ou ETFs setoriais) e apostar na reversão do resíduo. Carteira grande, neutra a mercado e setor.
+* [Baixo risco (betting against beta)](baixo-risco.md) - Comprar ativos de beta baixo, alavancados até beta 1, e vender os de beta alto, desalavancados. Explora a preferência de investidores sem acesso a alavancagem por ativos arriscados.
+* [Carry multiativos](carry-multiativos.md) - Comprar os ativos com maior carry (o retorno se os preços não mudarem) e vender os de menor, em moedas, títulos, índices e commodities. Paga bem em tempos calmos e perde junto em crises.
+* [Carteira multifator (valor + momentum + carry + qualidade)](multifator.md) - Combinar fatores com correlação baixa ou negativa num só portfólio. Valor e momentum são negativamente correlacionados, então a combinação tem Sharpe maior e drawdowns menores que cada um.
+* [Drift pós-resultado (PEAD)](pead.md) - Comprar ações logo após surpresas positivas de lucro e vender após surpresas negativas, porque o preço continua andando na direção da surpresa por semanas.
+* [Market making](market-making.md) - Ficar no livro de ofertas cotando compra e venda e ganhar o spread, controlando o estoque e o risco de negociar com quem sabe mais. A base dos HFTs e das mesas de liquidez.
+* [Momentum cross-section (vencedores menos perdedores)](momentum-cross-section.md) - Comprar os ativos que mais subiram nos últimos 12 meses (pulando o último) e vender os que mais caíram. Prêmio documentado em ações desde 1993 e em quase toda classe de ativo.
+* [Pairs trading](pares.md) - Achar dois ativos que andam juntos, esperar o spread entre eles se abrir e apostar que volta: compra o barato e vende o caro. A forma mais simples de arbitragem estatística.
+* [Qualidade (quality minus junk)](qualidade.md) - Comprar empresas lucrativas, estáveis, com balanço sólido e crescimento, e vender as de baixa qualidade, ajustando pelo preço. Tende a ir bem quando o mercado cai.
+* [Reversão de curto prazo](reversao-curto-prazo.md) - Comprar os ativos que mais caíram na última semana ou mês e vender os que mais subiram. Na prática, é ser pago por fornecer liquidez a quem tem pressa.
+* [Risk parity (paridade de risco)](risk-parity.md) - Alocar entre classes de ativos de forma que cada uma contribua igualmente para o risco, e alavancar o conjunto até a volatilidade desejada. Alternativa à carteira 60/40, dominada pelo risco de ações.
+* [Trend following (time-series momentum)](trend-following.md) - Ficar comprado em cada mercado cujo retorno recente foi positivo e vendido nos negativos, com tamanho inverso à volatilidade. A estratégia típica dos CTAs, com bom histórico em crises longas.
+* [Valor (barato menos caro)](valor.md) - Comprar ativos baratos por algum múltiplo fundamental e vender os caros. Em ações: book-to-market, lucro, fluxo de caixa. Em outras classes: câmbio real, rendimento real, reversão de 5 anos.
+* [Venda sistemática de volatilidade](venda-de-volatilidade.md) - Vender variância ou opções de índice, hedgeadas no delta, para coletar o prêmio entre a volatilidade implícita e a realizada. Ganhos frequentes e pequenos, perdas raras e enormes.
+* [Vol targeting (gestão pela volatilidade)](vol-targeting.md) - Escalar a exposição de uma estratégia pelo inverso da volatilidade recente para manter o risco constante. Melhora o Sharpe de vários fatores e reduz os crashes do momentum.

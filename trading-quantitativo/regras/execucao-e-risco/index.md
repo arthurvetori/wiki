@@ -1,0 +1,7 @@
+# Execução, custos e dimensionamento
+
+* [Dimensione pela volatilidade prevista, com teto de alavancagem](dimensione-pela-volatilidade.md) - A volatilidade é previsível e o retorno não. Escalar cada posição e a carteira pelo inverso da volatilidade recente mantém o risco estável e, em vários fatores, aumenta o Sharpe.
+* [Market maker ajusta as cotações pelo estoque, não só pelo mid](market-maker-cota-pelo-estoque.md) - Quem provê liquidez deve deslocar bid e ask contra o estoque acumulado (preço de reserva) e alargar o spread com volatilidade e incerteza. Cotar sempre em torno do mid acumula risco direcional.
+* [Os custos decidem a estratégia: giro alto precisa de muito sinal](custos-decidem-a-estrategia.md) - Muitas anomalias somem depois de custos. Estratégias com giro mensal abaixo de 50% em geral sobrevivem; acima disso, poucas. Use faixas de manutenção para girar menos.
+* [Use uma fração de Kelly, nunca o Kelly cheio](use-fracao-de-kelly.md) - Kelly maximiza o crescimento se μ e σ forem conhecidos. Como μ é estimado com muito erro, apostar o Kelly cheio leva facilmente a 2× Kelly, onde o crescimento é zero. Use metade ou menos.
+* [Venda de volatilidade se dimensiona pela cauda, não pelo Sharpe](venda-de-vol-se-dimensiona-pela-cauda.md) - Vender variância tem Sharpe histórico alto porque as perdas são raras. Dimensione pela perda num choque extremo (VIX dobrando ou triplicando num dia) e prefira estruturas com perda limitada.

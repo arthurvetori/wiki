@@ -62,6 +62,11 @@ SECTION_NAMES = {
     "hedge": "Hedge",
     "risco-de-mercado": "Risco de mercado (VaR, ES, replicação)",
     "licoes": "Lições de desastres com derivativos",
+    "trading-quantitativo": "Trading quantitativo: estratégias sistemáticas, backtest e execução",
+    "pesquisa-e-backtest": "Pesquisa, backtest e overfitting",
+    "fatores": "Prêmios de fator (momentum, valor, carry, baixo risco)",
+    "arbitragem-estatistica": "Arbitragem estatística e reversão à média",
+    "execucao-e-risco": "Execução, custos e dimensionamento",
 }
 
 REQUIRED = {  # campos obrigatórios por tipo (além de `type`)

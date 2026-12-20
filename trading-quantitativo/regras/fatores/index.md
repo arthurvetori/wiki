@@ -1,0 +1,7 @@
+# Prêmios de fator (momentum, valor, carry, baixo risco)
+
+* [Baixo risco depende de alavancagem barata](baixo-risco-depende-de-alavancagem.md) - O prêmio de baixo beta vem de quem não pode se alavancar. Para capturá-lo é preciso alavancar a perna de baixo beta, e a estratégia perde quando o financiamento aperta.
+* [Carry ganha devagar e perde em crises de liquidez: diversifique e limite](carry-perde-em-crises-de-liquidez.md) - Carry tem prêmio em todas as classes, mas as quedas coincidem com recessões globais e crises de liquidez, quando tudo perde junto. Diversifique entre classes e combine com tendência.
+* [Combine valor e momentum](combine-valor-e-momentum.md) - Valor e momentum têm prêmio positivo em quase toda classe de ativo e correlação negativa entre si. A combinação tem Sharpe bem maior e drawdowns menores que cada um isolado.
+* [Momentum quebra na virada do mercado: reduza depois de quedas fortes](momentum-quebra-na-virada-do-mercado.md) - Os grandes crashes do momentum acontecem quando o mercado se recupera após um bear market: os perdedores vendidos disparam. Reduza a exposição quando a volatilidade é alta e o mercado acabou de cair.
+* [Use trend following como proteção em crises longas, não em quedas instantâneas](tendencia-protege-em-crises-longas.md) - Trend following historicamente ganhou nas grandes crises que duram meses, porque tem tempo de virar vendido. Em quedas de um dia (gap) não protege. Use como diversificador, não como seguro.

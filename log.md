@@ -1,5 +1,14 @@
 # Directory Update Log
 
+## 2026-12-20
+
+**Seção nova: trading-quantitativo/** Pesquisa de estratégias quantitativas comuns em artigos acadêmicos (versões publicadas conferidas). Conteúdo:
+- 3 fontes: fatores e anomalias; arbitragem estatística, market making e volatilidade; metodologia de backtest, custos e dimensionamento.
+- 15 tipos de trade: momentum cross-section, trend following, valor, carry multiativos, baixo risco (BAB), qualidade, multifator, pares, stat arb por resíduos, reversão de curto prazo, PEAD, venda de volatilidade, market making, risk parity e vol targeting.
+- 10 conceitos: métricas, vieses de backtest, overfitting e múltiplos testes, validação com purga, modelos de fator, lei fundamental, custos e impacto, cointegração e OU, dimensionamento, decaimento e crowding.
+- 18 regras, em `pesquisa-e-backtest/`, `fatores/`, `arbitragem-estatistica/` e `execucao-e-risco/`.
+- Implementações em `trading-quantitativo/codigo/quant.py`, com 14 testes.
+
 ## 2026-12-19
 
 **Seção nova: derivativos/** Criada a partir de *Options, Futures, and Other Derivatives*, 11ª ed. global (Hull, 2022). Conteúdo:

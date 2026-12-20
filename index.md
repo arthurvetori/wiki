@@ -16,3 +16,4 @@ Comece por [AGENTS.md](AGENTS.md) (convenções) ou navegue abaixo.
 * [Macro trading (EM Fixed Income & FX)](macro-trading/) - 151 páginas
 * [Opções: volatilidade, modelos e estratégias](opcoes/) - 51 páginas
 * [Renda fixa: apreçamento, risco e gestão de carteira](renda-fixa/) - 41 páginas
+* [Trading quantitativo: estratégias sistemáticas, backtest e execução](trading-quantitativo/) - 46 páginas

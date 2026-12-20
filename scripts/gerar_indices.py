@@ -57,6 +57,11 @@ SECTION_NAMES = {
     "risco": "Risco de taxa e de modelo",
     "derivativos": "Derivativos de juros",
     "credito": "Crédito",
+    "derivativos": "Derivativos (Hull): mercados, apreçamento, risco e XVA",
+    "xva": "XVA: CVA, DVA, FVA, MVA e KVA",
+    "hedge": "Hedge",
+    "risco-de-mercado": "Risco de mercado (VaR, ES, replicação)",
+    "licoes": "Lições de desastres com derivativos",
 }
 
 REQUIRED = {  # campos obrigatórios por tipo (além de `type`)

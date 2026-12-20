@@ -2,6 +2,17 @@
 
 ## 2026-12-19
 
+**Seção nova: derivativos/** Criada a partir de *Options, Futures, and Other Derivatives*, 11ª ed. global (Hull, 2022). Conteúdo:
+- 12 conceitos: forwards e futuros, hedge, OIS/SOFR, swaps, propriedades das opções, avaliação neutra ao risco, processos e Itô, VaR/ES, risco de crédito, ajustes de convexidade, securitização, commodities e opções reais.
+- Pasta **xva/** com 7 páginas: visão geral, exposição e netting, CVA, DVA, FVA, MVA e KVA, com o debate teoria contra prática do cap. 9 e o contexto regulatório (SA-CCR, BA/SA-CVA, margem inicial bilateral e SIMM).
+- 3 páginas de modelos, 8 tipos de trade e 14 regras, em `xva/`, `hedge/`, `risco-de-mercado/` e `licoes/`.
+- Implementações em `derivativos/codigo/derivativos.py`, com 11 testes que reproduzem os exemplos do livro (CVA de 5,77 no forward de ouro, os quatro casos de colateral, o netting de 40 para 15).
+- Fonte extra com as referências de XVA e os documentos do BCBS.
+
+**Validação:** todas as seções passam no `gerar_indices.py --check`. Os testes passam: opcoes 19, renda-fixa 17, derivativos 11. Ainda não houve revisão humana.
+
+## 2026-12-19
+
 **Seção nova: renda-fixa/** Criada a partir de *Fixed-Income Securities* (Martellini, Priaulet e Priaulet, 2003). Conteúdo:
 - 11 conceitos: preços e taxas, estrutura a termo, curva zero, duration e convexidade, hedge por fatores, swaps, futuros e CTD, opções embutidas e OAS, spread de crédito, MBS e ABS, gestão passiva.
 - 5 modelos: comparativo de modelos de juros, árvore binomial calibrada, Vasicek e CIR, Black-76 para caps e swaptions, modelos de crédito.

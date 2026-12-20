@@ -1,0 +1,10 @@
+# Tipos de trade
+
+* [Colateralização via CSA](colateralizacao-csa.md) - Negociar um Credit Support Annex (threshold, montante mínimo, tipos de colateral, haircuts, remuneração) para reduzir a exposição de contraparte. Reduz o CVA e o FVA, mas cria risco operacional e de liquidez.
+* [Compensação central (CCP) contra bilateral](compensacao-central.md) - Decidir se um derivativo vai para uma CCP (margem inicial e de variação, netting multilateral) ou fica bilateral (CSA, CVA, margem inicial bilateral). A escolha troca risco de contraparte por custo de margem (MVA).
+* [Credit default swap (CDS)](cds.md) - Seguro contra o default de uma entidade de referência: o comprador paga um spread periódico e recebe a perda (face − valor recuperado) se houver evento de crédito. O spread par é aproximadamente λ(1 − R).
+* [Hedge com futuros (curto ou comprado)](hedge-com-futuros.md) - Vender futuros para proteger quem tem o ativo, ou comprar para quem vai comprá-lo, na razão de mínima variância. Troca risco de preço por risco de base.
+* [Hedge de CVA](hedge-de-cva.md) - Gerir a CVA como um derivativo: hedgear a sensibilidade aos spreads de crédito das contrapartes com CDS (single-name ou índice) e a sensibilidade às variáveis de mercado das exposições com os instrumentos usuais.
+* [Hedge e ajuste de beta com futuros de índice](hedge-de-beta.md) - Vender futuros de índice para zerar (ou reduzir) o risco sistemático de uma carteira de ações, mantendo a seleção de papéis. Também serve para aumentar o beta sem comprar ações.
+* [Total return swap (TRS)](total-return-swap.md) - Troca o retorno total de uma carteira de ativos de crédito por uma taxa flutuante mais spread. Funciona como financiamento: o banco compra os ativos e o cliente fica com o risco econômico.
+* [Tranches de CDO (sintético)](tranche-de-cdo.md) - Fatias de risco de uma carteira de créditos (ou de CDS, no sintético) com prioridades diferentes nas perdas. O preço depende criticamente da correlação de default, modelada pela cópula gaussiana de um fator.

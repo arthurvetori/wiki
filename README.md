@@ -1,23 +1,47 @@
 # Wiki de Trading
 
-Base de conhecimento aberta com **regras de trading**, **tipos de trade** e **conceitos** extraídos de livros de mercado. As regras foram reescritas com outras palavras e organizadas para:
+Base de conhecimento aberta, em português, com **regras de trading**, **tipos de trade**, **conceitos** e **modelos de apreçamento** tirados de livros de mercado e de artigos acadêmicos e regulatórios. O texto foi reescrito com outras palavras e organizado para:
 
 - 📓 **Obsidian:** abra a pasta como vault (links relativos e grafo).
 - 🤖 **Agentes de IA:** formato [Open Knowledge Format (OKF) v0.3](https://github.com/open-knowledge-format/open-knowledge-format), Markdown com frontmatter YAML. Veja [AGENTS.md](AGENTS.md).
 
-## Conteúdo
-### [Macro trading](macro-trading/) (EM Fixed Income & FX)
-| Fonte | Regras | Trades | Conceitos |
-|---|---|---|---|
-| Willer, Chandran & Lam (2020), *Trading Fixed Income and FX in Emerging Markets* | 65 | 32 | 13 |
-
 Comece pelo [index.md](index.md).
 
-## Aviso
-Conteúdo educacional. **Não é recomendação de investimento.** Os resultados citados são backtests dos autores dos livros, em geral sem custos de transação. Os resumos não substituem a leitura das obras originais.
+## Conteúdo
+
+| Seção | Base principal | Fontes | Regras | Trades | Conceitos | Modelos |
+|---|---|---|---|---|---|---|
+| [Macro trading](macro-trading/) | Willer, Chandran & Lam (2020), *Trading Fixed Income and FX in Emerging Markets*, mais artigos sobre curva de juros e prêmio de prazo (ACM, Kim-Wright, Cochrane-Piazzesi, BIS, BCB...) | 24 | 74 | 33 | 20 | – |
+| [Opções](opcoes/) | Natenberg (2015), Wystup (2006), Clark (2011) e artigos clássicos (Black-Scholes, Heston, SABR, Dupire) | 4 | 16 | 12 | 10 | 9 |
+| [Renda fixa](renda-fixa/) | Martellini, Priaulet & Priaulet (2003), *Fixed-Income Securities* | 1 | 13 | 10 | 11 | 5 |
+| [Derivativos](derivativos/) | Hull (2022), *Options, Futures, and Other Derivatives*, 11ª ed., com **XVA** (CVA, DVA, FVA, MVA, KVA) e documentos do BCBS e da ISDA | 2 | 14 | 8 | 12 + 7 XVA | 3 |
+
+Cada regra traz: a regra, por que funciona, evidência, exemplos do livro e ressalvas, sempre com nota de rodapé citando a seção da fonte.
+
+## Código
+As seções de opções, renda fixa e derivativos têm implementações em Python, com testes que reproduzem exemplos numéricos dos livros:
+
+| Arquivo | O que tem |
+|---|---|
+| [`opcoes/codigo/opcoes.py`](opcoes/codigo/opcoes.py) | Black-Scholes/Black-76, gregas, vol implícita, binomial, estimadores de vol, GARCH, convenções de delta de FX, vanna-volga, SABR, Heston, Dupire, Monte Carlo |
+| [`renda-fixa/codigo/renda_fixa.py`](renda-fixa/codigo/renda_fixa.py) | Preço, yield, duration e convexidade, bootstrap, Nelson-Siegel/Svensson, PCA, CTD, Vasicek, CIR, árvore Ho-Lee, OAS, caps e swaptions, Merton, MBS |
+| [`derivativos/codigo/derivativos.py`](derivativos/codigo/derivativos.py) | Forwards, hedge de mínima variância, VaR/ES, CDS, perfis de exposição (EE, PFE), CVA, FVA, MVA, SA-CCR, KVA |
+
+```bash
+pip install numpy scipy pyyaml
+python opcoes/codigo/test_opcoes.py
+python renda-fixa/codigo/test_renda_fixa.py
+python derivativos/codigo/test_derivativos.py
+```
 
 ## Manutenção
 ```bash
-pip install pyyaml
-python scripts/gerar_indices.py   # refaz os índices e valida os links
+python scripts/gerar_indices.py           # refaz os índices e as listas cruzadas, e valida
+python scripts/gerar_indices.py --check   # só valida
 ```
+A validação confere links relativos, slugs de trade, campos obrigatórios do frontmatter, fontes citadas e notas de rodapé. As convenções de edição estão em [AGENTS.md](AGENTS.md) e o histórico em [log.md](log.md).
+
+## Aviso
+- Conteúdo educacional. **Não é recomendação de investimento.**
+- Os resultados citados são backtests ou exemplos dos autores, em geral sem custos de transação e com amostras pequenas.
+- As páginas foram geradas com ajuda de IA a partir das obras e ainda não passaram por revisão humana (o campo `verified` marca as que passarem). Os resumos não substituem a leitura das obras originais, que não fazem parte deste repositório.
